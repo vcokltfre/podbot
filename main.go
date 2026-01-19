@@ -76,6 +76,10 @@ func handle(event *events.ApplicationCommandInteractionCreate) {
 	if data.CommandName() == "lookup" {
 		domain := data.String("domain")
 
+		if strings.HasPrefix(domain, "pronouns.") {
+			domain = strings.TrimPrefix(domain, "pronouns.")
+		}
+
 		pronouns, err := podgo.GetPronounsResolved(context.Background(), domain, false)
 		if err != nil {
 			slog.Error("error on fetching pronouns", slog.Any("err", err))
