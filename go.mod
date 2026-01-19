@@ -4,7 +4,7 @@ go 1.25.5
 
 require (
 	github.com/disgoorg/disgo v0.18.16
-	github.com/vcokltfre/podgo v0.0.0-20260119151207-38da41299d38
+	github.com/vcokltfre/podgo v0.0.0-20260119203304-1088b611af91
 )
 
 require (
