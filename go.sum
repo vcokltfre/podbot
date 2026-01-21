@@ -18,6 +18,8 @@ github.com/vcokltfre/podgo v0.0.0-20260119151207-38da41299d38 h1:UNneyD9GFDz3Dc/
 github.com/vcokltfre/podgo v0.0.0-20260119151207-38da41299d38/go.mod h1:TqDYVUBbiz9RXwx/II2p++TtkMMubekQZDgFKx61RtQ=
 github.com/vcokltfre/podgo v0.0.0-20260119203304-1088b611af91 h1:lVGXyH63u3r8ujKojBe/pBw2Go3x0HsH7IqPiCzjZBU=
 github.com/vcokltfre/podgo v0.0.0-20260119203304-1088b611af91/go.mod h1:TqDYVUBbiz9RXwx/II2p++TtkMMubekQZDgFKx61RtQ=
+github.com/vcokltfre/podgo v0.0.0-20260120171436-0e0a916d83c5 h1:YtAzzi4trFxC/Ksd8nw8f0kubHQwgsJJte0YdcqQQXk=
+github.com/vcokltfre/podgo v0.0.0-20260120171436-0e0a916d83c5/go.mod h1:TqDYVUBbiz9RXwx/II2p++TtkMMubekQZDgFKx61RtQ=
 golang.org/x/crypto v0.31.0 h1:ihbySMvVjLAeSH1IbfcRTkD/iNscyz8rGzjF/E5hV6U=
 golang.org/x/crypto v0.31.0/go.mod h1:kDsLvtWBEx7MV9tJOj9bnXsPbxwJQ6csT/x4KIN4Ssk=
 golang.org/x/sys v0.28.0 h1:Fksou7UEQUWlKvIdsqzJmUmCX3cZuD2+P3XyyzwMhlA=
