@@ -29,6 +29,11 @@ var command = discord.SlashCommandCreate{
 		discord.ApplicationIntegrationTypeGuildInstall,
 		discord.ApplicationIntegrationTypeUserInstall,
 	},
+	Contexts: []discord.InteractionContextType{
+		discord.InteractionContextTypeGuild,
+		discord.InteractionContextTypeBotDM,
+		discord.InteractionContextTypePrivateChannel,
+	},
 }
 
 func joinPronouns(pronoun podgo.Pronoun) string {
